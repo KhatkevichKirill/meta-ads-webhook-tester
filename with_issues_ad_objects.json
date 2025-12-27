@@ -1,0 +1,10 @@
+{
+  "field": "with_issues_ad_objects",
+  "value": {
+    "id": "111111111111",
+    "level": "AD",
+    "error_code": "567",
+    "error_summary": "error summary",
+    "error_message": "error message"
+  }
+}

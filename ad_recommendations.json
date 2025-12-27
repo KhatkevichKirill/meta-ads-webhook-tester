@@ -1,0 +1,13 @@
+{
+  "field": "ad_recommendations",
+  "value": {
+    "ad_account_id": "12345678910",
+    "ad_object_ids": [
+      "123",
+      "456"
+    ],
+    "recommendation_type": "AUTOFLOW_OPT_IN",
+    "recommendation_signature": "meta.1p.recommendation.autoflow_opt_in.123",
+    "recommendation_message": "Your ad recommendation is ready."
+  }
+}

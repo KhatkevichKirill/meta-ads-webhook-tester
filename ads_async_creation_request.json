@@ -1,0 +1,9 @@
+{
+  "field": "ads_async_creation_request",
+  "value": {
+    "status": "SUCCESS",
+    "result": {
+      "result_id": 123456789
+    }
+  }
+}

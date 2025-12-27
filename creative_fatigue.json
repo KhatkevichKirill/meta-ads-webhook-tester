@@ -1,0 +1,9 @@
+{
+  "field": "creative_fatigue",
+  "value": {
+    "ad_account_id": "111111111111",
+    "adgroup_id": "313213",
+    "creative_fatigue_level": "HIGH",
+    "creative_fatigue_message": "Your ad fatigue changed from medium to high. To address the fatigued ad, please try to create a new ad with different images/videos under same campaign, expand your audience, or try Advantage+ Creative."
+  }
+}

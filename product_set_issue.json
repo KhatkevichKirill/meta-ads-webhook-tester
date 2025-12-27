@@ -1,0 +1,10 @@
+{
+  "field": "product_set_issue",
+  "value": {
+    "ad_account_id": "111111111111",
+    "product_set_id": "222222222222",
+    "type": "ADS_PAUSED_DUE_TO_INSUFFICIENT_ELIGIBLE_ITEMS",
+    "description": "The product set contains fewer items than the minimum required to qualify for Dynamic Ads.",
+    "recommended_action": "Review the product set filter to ensure that the desired items are included in the product set."
+  }
+}
